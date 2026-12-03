@@ -162,10 +162,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenGlossary }) =>
           </div>
         </div>
 
-        {/* Bottom Copyright Bar */}
-        <div className="pt-8 text-xs text-emerald-100/80 text-center">
+        {/* Bottom Copyright & Disclaimer Bar */}
+        <div className="pt-8 text-xs text-emerald-100/80 text-center space-y-3">
           <p>
             &copy; {new Date().getFullYear()} FirstYear AU. All rights reserved. Settle into Australia with confidence.
+          </p>
+          <p className="max-w-3xl mx-auto text-[11px] leading-relaxed text-emerald-100/75">
+            This website is a student-created prototype developed for an academic assessment at Flinders University. The business, products and services presented are fictional and are not available for purchase or commercial engagement. This website is intended for educational purposes only.
           </p>
         </div>
       </div>
